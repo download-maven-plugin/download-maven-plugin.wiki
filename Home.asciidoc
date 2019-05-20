@@ -1,5 +1,10 @@
 ## Doing a release
 
+Prerequiste:
+
+. Performer of the release must have push permissions on the GitHub repository 
+. Performer of the release must have an account on Sonatype OSSHR and must be part of the maven-download-plugin team.
+
 Steps for performing a release:
 
 . Check for backward compatibility, adapt version if necessary (try using semantic versioning)
